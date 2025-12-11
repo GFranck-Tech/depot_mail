@@ -8,13 +8,13 @@ class PageAcceuil extends StatelessWidget {
     return Scaffold(
       //menu latéral
       drawer: Drawer(
-        shape: RoundedRectangleBorder(
-          borderRadius: BorderRadius.only(
-            topRight: Radius.zero,
-            bottomRight: Radius.zero,
+        shape: RoundedRectangleBorder( //permet de modifier la forme du drawer
+          borderRadius: BorderRadius.only( //bordure arrondi que sur un seul coté
+            topRight: Radius.zero,// pas d'arrondi en haut a droite
+            bottomRight: Radius.zero,// pas d'arrondi en bas a droite
           ),
         ),
-        backgroundColor: const Color.fromARGB(255, 241, 238, 238),
+        backgroundColor: const Color.fromARGB(255, 241, 238, 238),//couleur de fond du drawer
         child: ListView(
 
           children: [
@@ -29,7 +29,7 @@ class PageAcceuil extends StatelessWidget {
                     
                     Text('Gmail',
                         style: TextStyle(
-                          color: const Color.fromARGB(235, 16, 12, 12),
+                          color: const Color.fromARGB(235, 16, 12, 12),//couleur du texte
                           fontSize: 24,
                           fontWeight: FontWeight.bold,
                         )),
@@ -47,12 +47,12 @@ class PageAcceuil extends StatelessWidget {
                   borderRadius: BorderRadius.circular(8),//Bordure arrondi des elements
                 ),
                 tileColor: const Color.fromARGB(255, 240, 181, 139),  
-                //trailing: Icon(Icons.chevron_right),
-                leading: Icon(Icons.all_inbox),
+                 
+                leading: Icon(Icons.all_inbox),//icon a toutes les boites de reception a gauche
                 title: Text("Toutes les boites de reception",textAlign: TextAlign.left,
-                style:TextStyle(fontSize: 13,foreground: Paint()..color = Colors.white) , ),
+                style:TextStyle(fontSize: 13,foreground: Paint()..color = Colors.white) , ),//texte et couleur de l'element
 
-                onTap: () {           
+                onTap: () { //action au clic          
                   print("Toutes les boites de reception");
                 },
               ),
@@ -68,8 +68,8 @@ class PageAcceuil extends StatelessWidget {
                   borderRadius: BorderRadius.circular(8),//Bordure arrondi des elements
                 ),
                 //
-                //trailing: Icon(Icons.chevron_right),
-                leading: Icon(Icons.inbox),
+                 
+                leading: Icon(Icons.inbox),//Icone correspondant a principale a gauche
                 title: Text("Principale",textAlign: TextAlign.left,
                 style:TextStyle(fontSize: 13) ,),
                 onTap: () {
@@ -87,8 +87,8 @@ class PageAcceuil extends StatelessWidget {
                   borderRadius: BorderRadius.circular(8),//Bordure arrondi des elements
                 ),
                 //
-                //trailing: Icon(Icons.chevron_right),
-                leading: Icon(Icons.supervisor_account),
+                 
+                leading: Icon(Icons.supervisor_account),//Icone correspondant a reseaux sociaux a gauche
                 title: Text("Réseaux sociaux",textAlign: TextAlign.left,
                 style:TextStyle(fontSize: 13) ,),
                 onTap: () {
@@ -105,8 +105,8 @@ class PageAcceuil extends StatelessWidget {
                   borderRadius: BorderRadius.circular(8),//Bordure arrondi des elements
                 ),
                 //
-                //trailing: Icon(Icons.chevron_right),
-                leading: Icon(Icons.local_offer),
+                 
+                leading: Icon(Icons.local_offer),//Icone correspondant a shopping a gauche
                 title: Text("Shopping",textAlign: TextAlign.left,
                 style:TextStyle(fontSize: 13) ,),
                 onTap: () {
@@ -123,8 +123,8 @@ class PageAcceuil extends StatelessWidget {
                   borderRadius: BorderRadius.circular(8),//Bordure arrondi des elements
                 ),
                 //
-                //trailing: Icon(Icons.chevron_right),
-                leading: Icon(Icons.info),
+                 
+                leading: Icon(Icons.info),//Icone correspondant a notifications a gauche
                 title: Text("Notifications",textAlign: TextAlign.left,
                 style:TextStyle(fontSize: 13) ,),
                 onTap: () {
@@ -143,8 +143,8 @@ class PageAcceuil extends StatelessWidget {
                   borderRadius: BorderRadius.circular(8),//Bordure arrondi des elements
                 ),
                 //
-                //trailing: Icon(Icons.chevron_right),
-                leading: Icon(Icons.star_border),
+                 
+                leading: Icon(Icons.star_border),//icon correspondant aux favoris a gauche
                 title: Text("Favoris",textAlign: TextAlign.left,
                 style:TextStyle(fontSize: 13) ,),
                 onTap: () {
@@ -162,8 +162,8 @@ class PageAcceuil extends StatelessWidget {
                   borderRadius: BorderRadius.circular(8),//Bordure arrondi des elements
                 ),
                 //
-                //trailing: Icon(Icons.chevron_right),
-                leading: Icon(Icons.watch_later),
+                 
+                leading: Icon(Icons.watch_later), //icon correspondant en attente a gauche
                 title: Text("En attente",textAlign: TextAlign.left,
                 style:TextStyle(fontSize: 13) ,),
                 onTap: () {
@@ -181,8 +181,8 @@ class PageAcceuil extends StatelessWidget {
                   borderRadius: BorderRadius.circular(8),//Bordure arrondi des elements
                 ),
                 //
-                //trailing: Icon(Icons.chevron_right),
-                leading: Icon(Icons.label_important),
+                 
+                leading: Icon(Icons.label_important),//icon correspondant à important a gauche
                 title: Text("Important",textAlign: TextAlign.left,
                 style:TextStyle(fontSize: 13) ,),
                 onTap: () {
@@ -200,8 +200,8 @@ class PageAcceuil extends StatelessWidget {
                   borderRadius: BorderRadius.circular(8),//Bordure arrondi des elements
                 ),
                 //
-                //trailing: Icon(Icons.chevron_right),
-                leading: Icon(Icons.local_mall),
+                 
+                leading: Icon(Icons.local_mall),//icon correspondant aux achats a gauche
                 title: Text("Achats",textAlign: TextAlign.left,
                 style:TextStyle(fontSize: 13) ,),
                 onTap: () {
@@ -219,8 +219,8 @@ class PageAcceuil extends StatelessWidget {
                   borderRadius: BorderRadius.circular(8),//Bordure arrondi des elements
                 ),
                 //
-                //trailing: Icon(Icons.chevron_right),
-                leading: Icon(Icons.send),
+                 
+                leading: Icon(Icons.send),//icon correspondant a envoyés a gauche
                 title: Text("Envoyés",textAlign: TextAlign.left,
                 style:TextStyle(fontSize: 13) ,),
                 onTap: () {
@@ -239,8 +239,8 @@ class PageAcceuil extends StatelessWidget {
                   borderRadius: BorderRadius.circular(8),//Bordure arrondi des elements
                 ),
                 //
-                //trailing: Icon(Icons.chevron_right),
-                leading: Icon(Icons.schedule_send),
+                 
+                leading: Icon(Icons.schedule_send),//icon correspondant a envois programmés a gauche
                 title: Text("Envois programmés",textAlign: TextAlign.left,
                 style:TextStyle(fontSize: 13) ,),
                 onTap: () {
@@ -258,8 +258,8 @@ class PageAcceuil extends StatelessWidget {
                   borderRadius: BorderRadius.circular(8),//Bordure arrondi des elements
                 ),
                 //
-                //trailing: Icon(Icons.chevron_right),
-                leading: Icon(Icons.send_time_extension),
+                 
+                leading: Icon(Icons.send_time_extension),//icon correspondant a boite d'envoi a gauche
                 title: Text("Boite d'envoi",textAlign: TextAlign.left,
                 style:TextStyle(fontSize: 13) ,),
                 onTap: () {
@@ -277,8 +277,8 @@ class PageAcceuil extends StatelessWidget {
                   borderRadius: BorderRadius.circular(8),//Bordure arrondi des elements
                 ),
                 //
-                //trailing: Icon(Icons.chevron_right),
-                leading: Icon(Icons.insert_drive_file),
+                 
+                leading: Icon(Icons.insert_drive_file),//Icon correspondant a brouillon a gauche
                 title: Text("Brouillon",textAlign: TextAlign.left,
                 style:TextStyle(fontSize: 13) ,),
                 onTap: () {
@@ -296,8 +296,8 @@ class PageAcceuil extends StatelessWidget {
                   borderRadius: BorderRadius.circular(8),//Bordure arrondi des elements
                 ),
                 //
-                //trailing: Icon(Icons.chevron_right),
-                leading: Icon(Icons.perm_media),
+                 
+                leading: Icon(Icons.perm_media),//Icon correspondant a tous les messages a gauche
                 title: Text("Tous les messages",textAlign: TextAlign.left,
                 style:TextStyle(fontSize: 13) ,),
                 onTap: () {
@@ -315,8 +315,8 @@ class PageAcceuil extends StatelessWidget {
                   borderRadius: BorderRadius.circular(8),//Bordure arrondi des elements
                 ),
                 //
-                //trailing: Icon(Icons.chevron_right),
-                leading: Icon(Icons.report),
+                 
+                leading: Icon(Icons.report),//Icon correspondant a spam a gauche
                 title: Text("Spam",textAlign: TextAlign.left,
                 style:TextStyle(fontSize: 13) ,),
                 onTap: () {
@@ -334,8 +334,8 @@ class PageAcceuil extends StatelessWidget {
                   borderRadius: BorderRadius.circular(8),//Bordure arrondi des elements
                 ),
                 //
-                //trailing: Icon(Icons.chevron_right),
-                leading: Icon(Icons.delete),
+                 
+                leading: Icon(Icons.delete),//Icone correspondant a corbeille a gauche
                 title: Text("Corbeille",textAlign: TextAlign.left,
                 style:TextStyle(fontSize: 13) ,),
                 onTap: () {
@@ -354,8 +354,8 @@ class PageAcceuil extends StatelessWidget {
                   borderRadius: BorderRadius.circular(8),//Bordure arrondi des elements
                 ),
                 //
-                //trailing: Icon(Icons.chevron_right),
-                leading: Icon(Icons.add),
+                 
+                leading: Icon(Icons.add),//Icone correspondant a creer a gauche
                 title: Text("Créer",textAlign: TextAlign.left,
                 style:TextStyle(fontSize: 13) ,),
                 onTap: () {
@@ -374,8 +374,8 @@ class PageAcceuil extends StatelessWidget {
                   borderRadius: BorderRadius.circular(8),//Bordure arrondi des elements
                 ),
                 //
-                //trailing: Icon(Icons.chevron_right),
-                leading: Icon(Icons.settings),
+                 
+                leading: Icon(Icons.settings),//Icone correspondant a parametre a gauche
                 title: Text("Paramètres",textAlign: TextAlign.left,
                 style:TextStyle(fontSize: 13) ,),
                 onTap: () {
@@ -393,8 +393,8 @@ class PageAcceuil extends StatelessWidget {
                   borderRadius: BorderRadius.circular(8),//Bordure arrondi des elements
                 ),
                 //
-                //trailing: Icon(Icons.chevron_right),
-                leading: Icon(Icons.rate_review),
+                 
+                leading: Icon(Icons.rate_review),//Icone correspondant a votre avis a gauche
                 title: Text("Votre avis",textAlign: TextAlign.left,
                 style:TextStyle(fontSize: 13) ,),
                 onTap: () {
@@ -413,8 +413,8 @@ class PageAcceuil extends StatelessWidget {
                   borderRadius: BorderRadius.circular(8),//Bordure arrondi des elements
                 ),
                 //
-                //trailing: Icon(Icons.chevron_right),
-                leading: Icon(Icons.help),
+                 
+                leading: Icon(Icons.help),//Icone correspondant a aide a gauche
                 title: Text("Aide",textAlign: TextAlign.left,
                 style:TextStyle(fontSize: 13) ,),
                 onTap: () {
